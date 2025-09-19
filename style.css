@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.header{
+    width: 1440px;
+    margin: 0 auto;
+    padding:0 160px;
+    border: 2px solid red;
+}
+
+.nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul{
+    display: flex;
+    align-items: center;
+    gap: 78px
+}
+
+.nav ul li{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.button{
+    color: red;
+}
+
+.logo{
+    width: 1440px;
+    height: 533px;
+    padding-left: 90px;
+}
+
+.services {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+
+.service img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+}
+
+.service .text {
+  flex: 1;
+}
+
+.service h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service p {
+  color: #444;
+}
+
+.contact {
+  background: #10c9c3; 
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.map {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form {
+  flex: 1;
+  size-width: 300px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: (90deg, #38ef7d, #11998e);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: (90deg, #11998e, #38ef7d);
+}
